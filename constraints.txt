@@ -1,0 +1,11 @@
+# Reference environment for the 2D comparison, Python 3.11
+gudhi==3.13.0
+numpy==2.3.4
+scipy==1.16.3
+scikit-learn==1.7.2
+umap-learn==0.5.9.post2
+pynndescent==0.5.13
+numba==0.62.1
+llvmlite==0.45.1
+joblib==1.5.2
+matplotlib==3.10.6
